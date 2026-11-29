@@ -44,8 +44,8 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🚀 My recent contributions</summary>
 
 
+- [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) - Global GuideAlong Tours Explorer [today]
 - [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [2 days ago]
-- [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) - Global GuideAlong Tours Explorer [3 days ago]
 - [setchy/installme.zip](https://github.com/setchy/installme.zip) - Who thought zip domains were a good idea? [4 days ago]
 - [gitify-app/gitify](https://github.com/gitify-app/gitify) - Git notifications on your menu bar. Available on macOS, Windows &amp; Linux. [4 days ago]
 - [setchy/thoughtworks-tech-radar-volumes](https://github.com/setchy/thoughtworks-tech-radar-volumes) - CLI and complete collection of Thoughtworks Technology Radar datasets (JSON, CSV and Google Sheets) [4 days ago]
@@ -95,7 +95,7 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 - [github-community-projects/evergreen](https://github.com/github-community-projects/evergreen): ⭐ 228
 - [apache/devlake](https://github.com/apache/devlake): ⭐ 3210
 - [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag): ⭐ 2150
-- [anomalyco/hex](https://github.com/anomalyco/hex): ⭐ 9053
+- [anomalyco/hex](https://github.com/anomalyco/hex): ⭐ 9116
 - [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore): ⭐ 3896
 - [setchy/onlydevs](https://github.com/setchy/onlydevs): ⭐ 1
 
