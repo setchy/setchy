@@ -44,16 +44,16 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🚀 My recent contributions</summary>
 
 
-- [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) - Global GuideAlong Tours Explorer [today]
-- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [2 days ago]
-- [setchy/installme.zip](https://github.com/setchy/installme.zip) - Who thought zip domains were a good idea? [4 days ago]
-- [gitify-app/gitify](https://github.com/gitify-app/gitify) - Git notifications on your menu bar. Available on macOS, Windows &amp; Linux. [4 days ago]
-- [setchy/thoughtworks-tech-radar-volumes](https://github.com/setchy/thoughtworks-tech-radar-volumes) - CLI and complete collection of Thoughtworks Technology Radar datasets (JSON, CSV and Google Sheets) [4 days ago]
-- [gitify-app/website](https://github.com/gitify-app/website) - The source code of gitify.io [4 days ago]
-- [gitify-app/gnome](https://github.com/gitify-app/gnome) - Anchors the Gitify window to its tray icon on GNOME. [4 days ago]
-- [setchy/renovate-config](https://github.com/setchy/renovate-config) - Shared Renovate presets &amp; validation for the setchy organization [4 days ago]
-- [setchy/homebrew-brews](https://github.com/setchy/homebrew-brews) - 🍻 My brews [4 days ago]
-- [setchy/atlassify](https://github.com/setchy/atlassify) - Atlassian notifications on your menu bar. Available on macOS, Windows &amp; Linux.  [4 days ago]
+- [gitify-app/gitify](https://github.com/gitify-app/gitify) - Git notifications on your menu bar. Available on macOS, Windows &amp; Linux. [1 day ago]
+- [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) - Global GuideAlong Tours Explorer [1 day ago]
+- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [3 days ago]
+- [setchy/installme.zip](https://github.com/setchy/installme.zip) - Who thought zip domains were a good idea? [5 days ago]
+- [setchy/thoughtworks-tech-radar-volumes](https://github.com/setchy/thoughtworks-tech-radar-volumes) - CLI and complete collection of Thoughtworks Technology Radar datasets (JSON, CSV and Google Sheets) [5 days ago]
+- [gitify-app/website](https://github.com/gitify-app/website) - The source code of gitify.io [5 days ago]
+- [gitify-app/gnome](https://github.com/gitify-app/gnome) - Anchors the Gitify window to its tray icon on GNOME. [5 days ago]
+- [setchy/renovate-config](https://github.com/setchy/renovate-config) - Shared Renovate presets &amp; validation for the setchy organization [5 days ago]
+- [setchy/homebrew-brews](https://github.com/setchy/homebrew-brews) - 🍻 My brews [5 days ago]
+- [setchy/atlassify](https://github.com/setchy/atlassify) - Atlassian notifications on your menu bar. Available on macOS, Windows &amp; Linux.  [5 days ago]
 
 </details>
 
@@ -61,26 +61,26 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🔀 My recent pull requests</summary>
 
 
-- OPEN - [feat(issues): surface GitHub issue statuses](https://github.com/gitify-app/gitify/pull/3737) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [2 days ago]
-- OPEN - [feat(connection): recover sooner after a failed wake fetch](https://github.com/gitify-app/gitify/pull/3736) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [2 days ago]
-- MERGED - [chore(data): backfill completed tour dates](https://github.com/setchy/guidealong-maps/pull/171) to [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) [3 days ago]
-- MERGED - [fix: show update download status in tray menu](https://github.com/setchy/atlassify/pull/4129) to [setchy/atlassify](https://github.com/setchy/atlassify) [4 days ago]
-- MERGED - [fix: show update download status in tray menu](https://github.com/gitify-app/gitify/pull/3735) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [4 days ago]
-- MERGED - [chore(ci): remove redundant Pages deployment workflow](https://github.com/setchy/installme.zip/pull/21) to [setchy/installme.zip](https://github.com/setchy/installme.zip) [4 days ago]
-- MERGED - [ci: use self-repository references for reusable workflows](https://github.com/gitify-app/gitify/pull/3733) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [4 days ago]
-- CLOSED - [chore(release): streamline release notes](https://github.com/setchy/atlassify/pull/4128) to [setchy/atlassify](https://github.com/setchy/atlassify) [4 days ago]
-- MERGED - [chore(release): recognize core dependency updates in release notes](https://github.com/gitify-app/electron-menubar/pull/338) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [4 days ago]
-- MERGED - [chore(release): simplify dependency changelog rules](https://github.com/gitify-app/gitify/pull/3732) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [4 days ago]
-- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/thoughtworks-tech-radar-volumes/pull/1266) to [setchy/thoughtworks-tech-radar-volumes](https://github.com/setchy/thoughtworks-tech-radar-volumes) [4 days ago]
-- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/renovate-config/pull/50) to [setchy/renovate-config](https://github.com/setchy/renovate-config) [4 days ago]
-- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/meme-driven.dev/pull/580) to [setchy/meme-driven.dev](https://github.com/setchy/meme-driven.dev) [4 days ago]
-- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/installme.zip/pull/20) to [setchy/installme.zip](https://github.com/setchy/installme.zip) [4 days ago]
-- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/guidealong-maps/pull/169) to [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) [4 days ago]
-- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/homebrew-brews/pull/93) to [setchy/homebrew-brews](https://github.com/setchy/homebrew-brews) [4 days ago]
-- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/chip-index/pull/28) to [setchy/chip-index](https://github.com/setchy/chip-index) [4 days ago]
-- MERGED - [chore(ci): verify GitHub Actions lockfile](https://github.com/gitify-app/website/pull/832) to [gitify-app/website](https://github.com/gitify-app/website) [4 days ago]
-- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/gitify-app/electron-menubar/pull/337) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [4 days ago]
-- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/gitify-app/kde/pull/43) to [gitify-app/kde](https://github.com/gitify-app/kde) [4 days ago]
+- OPEN - [feat(issues): surface GitHub issue statuses](https://github.com/gitify-app/gitify/pull/3737) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [3 days ago]
+- OPEN - [feat(connection): recover sooner after a failed wake fetch](https://github.com/gitify-app/gitify/pull/3736) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [3 days ago]
+- MERGED - [chore(data): backfill completed tour dates](https://github.com/setchy/guidealong-maps/pull/171) to [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) [4 days ago]
+- MERGED - [fix: show update download status in tray menu](https://github.com/setchy/atlassify/pull/4129) to [setchy/atlassify](https://github.com/setchy/atlassify) [5 days ago]
+- MERGED - [fix: show update download status in tray menu](https://github.com/gitify-app/gitify/pull/3735) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [5 days ago]
+- MERGED - [chore(ci): remove redundant Pages deployment workflow](https://github.com/setchy/installme.zip/pull/21) to [setchy/installme.zip](https://github.com/setchy/installme.zip) [5 days ago]
+- MERGED - [ci: use self-repository references for reusable workflows](https://github.com/gitify-app/gitify/pull/3733) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [5 days ago]
+- CLOSED - [chore(release): streamline release notes](https://github.com/setchy/atlassify/pull/4128) to [setchy/atlassify](https://github.com/setchy/atlassify) [5 days ago]
+- MERGED - [chore(release): recognize core dependency updates in release notes](https://github.com/gitify-app/electron-menubar/pull/338) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [5 days ago]
+- MERGED - [chore(release): simplify dependency changelog rules](https://github.com/gitify-app/gitify/pull/3732) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [5 days ago]
+- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/thoughtworks-tech-radar-volumes/pull/1266) to [setchy/thoughtworks-tech-radar-volumes](https://github.com/setchy/thoughtworks-tech-radar-volumes) [5 days ago]
+- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/renovate-config/pull/50) to [setchy/renovate-config](https://github.com/setchy/renovate-config) [5 days ago]
+- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/meme-driven.dev/pull/580) to [setchy/meme-driven.dev](https://github.com/setchy/meme-driven.dev) [5 days ago]
+- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/installme.zip/pull/20) to [setchy/installme.zip](https://github.com/setchy/installme.zip) [5 days ago]
+- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/guidealong-maps/pull/169) to [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) [5 days ago]
+- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/homebrew-brews/pull/93) to [setchy/homebrew-brews](https://github.com/setchy/homebrew-brews) [5 days ago]
+- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/setchy/chip-index/pull/28) to [setchy/chip-index](https://github.com/setchy/chip-index) [5 days ago]
+- MERGED - [chore(ci): verify GitHub Actions lockfile](https://github.com/gitify-app/website/pull/832) to [gitify-app/website](https://github.com/gitify-app/website) [5 days ago]
+- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/gitify-app/electron-menubar/pull/337) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [5 days ago]
+- MERGED - [chore(ci): lint and verify GitHub Actions workflows](https://github.com/gitify-app/kde/pull/43) to [gitify-app/kde](https://github.com/gitify-app/kde) [5 days ago]
 
 </details>
 
@@ -89,13 +89,13 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 
 
 - [8rank/iKnow](https://github.com/8rank/iKnow): ⭐ 691
-- [dbt-labs/metricflow](https://github.com/dbt-labs/metricflow): ⭐ 1904
+- [dbt-labs/metricflow](https://github.com/dbt-labs/metricflow): ⭐ 1905
 - [github-community-projects/stale-repos](https://github.com/github-community-projects/stale-repos): ⭐ 206
 - [github-community-projects/org-metrics-dashboard](https://github.com/github-community-projects/org-metrics-dashboard): ⭐ 87
 - [github-community-projects/evergreen](https://github.com/github-community-projects/evergreen): ⭐ 228
 - [apache/devlake](https://github.com/apache/devlake): ⭐ 3210
 - [thomaspoignant/go-feature-flag](https://github.com/thomaspoignant/go-feature-flag): ⭐ 2150
-- [anomalyco/hex](https://github.com/anomalyco/hex): ⭐ 9116
+- [anomalyco/hex](https://github.com/anomalyco/hex): ⭐ 9149
 - [SchemaStore/schemastore](https://github.com/SchemaStore/schemastore): ⭐ 3896
 - [setchy/onlydevs](https://github.com/setchy/onlydevs): ⭐ 1
 
