@@ -51,8 +51,8 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 - [gitify-app/website](https://github.com/gitify-app/website) - The source code of gitify.io [6 days ago]
 - [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) - ➖ High level way to create menubar desktop applications with Electron [1 week ago]
 - [gitify-app/gitify](https://github.com/gitify-app/gitify) - Git notifications on your menu bar. Available on macOS, Windows &amp; Linux. [1 week ago]
-- [setchy/meme-driven.dev](https://github.com/setchy/meme-driven.dev) - Meme Driven Development (MDD) - A novel (and fun) approach to modern software development [1 week ago]
 - [setchy/homebrew-brews](https://github.com/setchy/homebrew-brews) - 🍻 My brews [1 week ago]
+- [setchy/meme-driven.dev](https://github.com/setchy/meme-driven.dev) - Meme Driven Development (MDD) - A novel (and fun) approach to modern software development [1 week ago]
 - [setchy/atlassify](https://github.com/setchy/atlassify) - Atlassian notifications on your menu bar. Available on macOS, Windows &amp; Linux.  [1 week ago]
 
 </details>
@@ -88,14 +88,14 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>⭐ Latest projects I've starred</summary>
 
 
-- [seeARMS/keystone](https://github.com/seeARMS/keystone): ⭐ 1345
-- [l3montree-dev/devguard](https://github.com/l3montree-dev/devguard): ⭐ 229
+- [seeARMS/keystone](https://github.com/seeARMS/keystone): ⭐ 1350
+- [l3montree-dev/devguard](https://github.com/l3montree-dev/devguard): ⭐ 228
 - [Sportarr/Sportarr](https://github.com/Sportarr/Sportarr): ⭐ 678
 - [Off-Camber/open-frame](https://github.com/Off-Camber/open-frame): ⭐ 4
 - [8rank/iKnow](https://github.com/8rank/iKnow): ⭐ 705
-- [dbt-labs/metricflow](https://github.com/dbt-labs/metricflow): ⭐ 1913
+- [dbt-labs/metricflow](https://github.com/dbt-labs/metricflow): ⭐ 1914
 - [github-community-projects/stale-repos](https://github.com/github-community-projects/stale-repos): ⭐ 206
-- [github-community-projects/org-metrics-dashboard](https://github.com/github-community-projects/org-metrics-dashboard): ⭐ 86
+- [github-community-projects/org-metrics-dashboard](https://github.com/github-community-projects/org-metrics-dashboard): ⭐ 85
 - [github-community-projects/evergreen](https://github.com/github-community-projects/evergreen): ⭐ 227
 - [apache/devlake](https://github.com/apache/devlake): ⭐ 3214
 
