@@ -45,12 +45,12 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 
 
 - [graphql-java-kickstart/graphql-java-kickstart.github.io](https://github.com/graphql-java-kickstart/graphql-java-kickstart.github.io) - GraphQL Kickstart Documentation [today]
-- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [1 day ago]
 - [graphql-java-kickstart/documentation](https://github.com/graphql-java-kickstart/documentation) -  [1 day ago]
-- [setchy/atlassify](https://github.com/setchy/atlassify) - Atlassian notifications on your menu bar. Available on macOS, Windows &amp; Linux.  [2 days ago]
-- [setchy/homebrew-brews](https://github.com/setchy/homebrew-brews) - 🍻 My brews [3 days ago]
-- [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) - ➖ High level way to create menubar desktop applications with Electron [3 days ago]
-- [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) - Global GuideAlong Tours Explorer [6 days ago]
+- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [2 days ago]
+- [setchy/atlassify](https://github.com/setchy/atlassify) - Atlassian notifications on your menu bar. Available on macOS, Windows &amp; Linux.  [3 days ago]
+- [setchy/homebrew-brews](https://github.com/setchy/homebrew-brews) - 🍻 My brews [4 days ago]
+- [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) - ➖ High level way to create menubar desktop applications with Electron [4 days ago]
+- [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) - Global GuideAlong Tours Explorer [1 week ago]
 - [gitify-app/website](https://github.com/gitify-app/website) - The source code of gitify.io [1 week ago]
 - [setchy/meme-driven.dev](https://github.com/setchy/meme-driven.dev) - Meme Driven Development (MDD) - A novel (and fun) approach to modern software development [1 week ago]
 - [gitify-app/gitify](https://github.com/gitify-app/gitify) - Git notifications on your menu bar. Available on macOS, Windows &amp; Linux. [1 week ago]
@@ -61,8 +61,8 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🔀 My recent pull requests</summary>
 
 
-- OPEN - [ci: use native Release Please commit author credits](https://github.com/setchy/atlassify/pull/4211) to [setchy/atlassify](https://github.com/setchy/atlassify) [1 day ago]
-- MERGED - [fix(sonar): explicitly discard unused promise results](https://github.com/setchy/atlassify/pull/4210) to [setchy/atlassify](https://github.com/setchy/atlassify) [2 days ago]
+- OPEN - [ci: use native Release Please commit author credits](https://github.com/setchy/atlassify/pull/4211) to [setchy/atlassify](https://github.com/setchy/atlassify) [2 days ago]
+- MERGED - [fix(sonar): explicitly discard unused promise results](https://github.com/setchy/atlassify/pull/4210) to [setchy/atlassify](https://github.com/setchy/atlassify) [3 days ago]
 - OPEN - [Support direct and indirect dependency grouping](https://github.com/dependabot/dependabot-core/pull/17101) to [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) [1 week ago]
 - MERGED - [fix(visual): install libjson-glib for Cinnamon](https://github.com/gitify-app/electron-menubar/pull/361) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [1 week ago]
 - CLOSED - [ci: use actionlint fork with self-repository syntax support](https://github.com/setchy/atlassify/pull/4171) to [setchy/atlassify](https://github.com/setchy/atlassify) [1 week ago]
@@ -88,16 +88,16 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>⭐ Latest projects I've starred</summary>
 
 
-- [cloudflare/cf](https://github.com/cloudflare/cf): ⭐ 1241
-- [githubnext/projections](https://github.com/githubnext/projections): ⭐ 1120
-- [l3montree-dev/devguard-web](https://github.com/l3montree-dev/devguard-web): ⭐ 27
+- [cloudflare/cf](https://github.com/cloudflare/cf): ⭐ 1245
+- [githubnext/projections](https://github.com/githubnext/projections): ⭐ 1153
+- [l3montree-dev/devguard-web](https://github.com/l3montree-dev/devguard-web): ⭐ 28
 - [canonical/reposcan](https://github.com/canonical/reposcan): ⭐ 7
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand): ⭐ 10743
-- [seeARMS/keystone](https://github.com/seeARMS/keystone): ⭐ 1477
-- [l3montree-dev/devguard](https://github.com/l3montree-dev/devguard): ⭐ 232
-- [Sportarr/Sportarr](https://github.com/Sportarr/Sportarr): ⭐ 685
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand): ⭐ 11124
+- [seeARMS/keystone](https://github.com/seeARMS/keystone): ⭐ 1483
+- [l3montree-dev/devguard](https://github.com/l3montree-dev/devguard): ⭐ 235
+- [Sportarr/Sportarr](https://github.com/Sportarr/Sportarr): ⭐ 686
 - [Off-Camber/open-frame](https://github.com/Off-Camber/open-frame): ⭐ 4
-- [8rank/iKnow](https://github.com/8rank/iKnow): ⭐ 724
+- [8rank/iKnow](https://github.com/8rank/iKnow): ⭐ 726
 
 </details>
 
