@@ -44,14 +44,14 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🚀 My recent contributions</summary>
 
 
-- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [3 days ago]
-- [setchy/dgs-extended-formatters](https://github.com/setchy/dgs-extended-formatters) - A set of DGS Directives for common formatting use-cases [3 days ago]
-- [setchy/atlassify](https://github.com/setchy/atlassify) - Atlassian notifications on your menu bar. Available on macOS, Windows &amp; Linux.  [4 days ago]
-- [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) - Global GuideAlong Tours Explorer [5 days ago]
+- [graphql-java-kickstart/documentation](https://github.com/graphql-java-kickstart/documentation) -  [1 day ago]
+- [graphql-java-kickstart/graphql-java-kickstart.github.io](https://github.com/graphql-java-kickstart/graphql-java-kickstart.github.io) - GraphQL Kickstart Documentation [1 day ago]
+- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [4 days ago]
+- [setchy/dgs-extended-formatters](https://github.com/setchy/dgs-extended-formatters) - A set of DGS Directives for common formatting use-cases [4 days ago]
+- [setchy/atlassify](https://github.com/setchy/atlassify) - Atlassian notifications on your menu bar. Available on macOS, Windows &amp; Linux.  [5 days ago]
+- [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) - Global GuideAlong Tours Explorer [6 days ago]
 - [setchy/homebrew-brews](https://github.com/setchy/homebrew-brews) - 🍻 My brews [1 week ago]
 - [gitify-app/gitify](https://github.com/gitify-app/gitify) - Git notifications on your menu bar. Available on macOS, Windows &amp; Linux. [1 week ago]
-- [graphql-java-kickstart/documentation](https://github.com/graphql-java-kickstart/documentation) -  [1 week ago]
-- [graphql-java-kickstart/graphql-java-kickstart.github.io](https://github.com/graphql-java-kickstart/graphql-java-kickstart.github.io) - GraphQL Kickstart Documentation [1 week ago]
 - [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) - ➖ High level way to create menubar desktop applications with Electron [2 weeks ago]
 - [gitify-app/website](https://github.com/gitify-app/website) - The source code of gitify.io [3 weeks ago]
 
@@ -61,7 +61,8 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🔀 My recent pull requests</summary>
 
 
-- MERGED - [chore(deps): update GitHub Actions workflows](https://github.com/chentsulin/awesome-graphql/pull/895) to [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) [3 days ago]
+- OPEN - [ci: harden PR triage for forks](https://github.com/gitify-app/gitify/pull/3859) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 day ago]
+- MERGED - [chore(deps): update GitHub Actions workflows](https://github.com/chentsulin/awesome-graphql/pull/895) to [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) [4 days ago]
 - MERGED - [fix(deps): repair stale i18next lockfile references](https://github.com/gitify-app/gitify/pull/3826) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 week ago]
 - MERGED - [Revert &#34;chore(deps): lock file maintenance&#34;](https://github.com/gitify-app/gitify/pull/3825) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 week ago]
 - OPEN - [fix: preserve native author mentions in changelogs](https://github.com/googleapis/release-please/pull/2989) to [googleapis/release-please](https://github.com/googleapis/release-please) [1 week ago]
@@ -78,9 +79,8 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 - MERGED - [fix(security): validate external links in the main process](https://github.com/gitify-app/gitify/pull/3755) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [3 weeks ago]
 - MERGED - [feat(issues): surface GitHub issue statuses](https://github.com/gitify-app/gitify/pull/3737) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [4 weeks ago]
 - CLOSED - [feat(connection): recover sooner after a failed wake fetch](https://github.com/gitify-app/gitify/pull/3736) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [4 weeks ago]
-- MERGED - [chore(data): backfill completed tour dates](https://github.com/setchy/guidealong-maps/pull/171) to [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) [4 weeks ago]
+- MERGED - [chore(data): backfill completed tour dates](https://github.com/setchy/guidealong-maps/pull/171) to [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) [1 month ago]
 - MERGED - [fix: show update download status in tray menu](https://github.com/setchy/atlassify/pull/4129) to [setchy/atlassify](https://github.com/setchy/atlassify) [1 month ago]
-- MERGED - [fix: show update download status in tray menu](https://github.com/gitify-app/gitify/pull/3735) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 month ago]
 
 </details>
 
@@ -88,16 +88,16 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>⭐ Latest projects I've starred</summary>
 
 
-- [cyriltovena/leech](https://github.com/cyriltovena/leech): ⭐ 297
-- [anomalyco/rune](https://github.com/anomalyco/rune): ⭐ 14501
-- [Blueforcer/awtrix-ng](https://github.com/Blueforcer/awtrix-ng): ⭐ 628
-- [Blueforcer/awtrix3](https://github.com/Blueforcer/awtrix3): ⭐ 2332
-- [cloudflare/cf](https://github.com/cloudflare/cf): ⭐ 1303
-- [githubnext/projections](https://github.com/githubnext/projections): ⭐ 1425
+- [cyriltovena/leech](https://github.com/cyriltovena/leech): ⭐ 371
+- [anomalyco/rune](https://github.com/anomalyco/rune): ⭐ 14702
+- [Blueforcer/awtrix-ng](https://github.com/Blueforcer/awtrix-ng): ⭐ 629
+- [Blueforcer/awtrix3](https://github.com/Blueforcer/awtrix3): ⭐ 2333
+- [cloudflare/cf](https://github.com/cloudflare/cf): ⭐ 1309
+- [githubnext/projections](https://github.com/githubnext/projections): ⭐ 1428
 - [l3montree-dev/devguard-web](https://github.com/l3montree-dev/devguard-web): ⭐ 28
 - [canonical/reposcan](https://github.com/canonical/reposcan): ⭐ 7
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand): ⭐ 14563
-- [seeARMS/keystone](https://github.com/seeARMS/keystone): ⭐ 1722
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand): ⭐ 14681
+- [seeARMS/keystone](https://github.com/seeARMS/keystone): ⭐ 1735
 
 </details>
 
