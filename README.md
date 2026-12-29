@@ -44,10 +44,10 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🚀 My recent contributions</summary>
 
 
-- [graphql-java-kickstart/documentation](https://github.com/graphql-java-kickstart/documentation) -  [3 days ago]
-- [graphql-java-kickstart/graphql-java-kickstart.github.io](https://github.com/graphql-java-kickstart/graphql-java-kickstart.github.io) - GraphQL Kickstart Documentation [3 days ago]
-- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [6 days ago]
-- [setchy/dgs-extended-formatters](https://github.com/setchy/dgs-extended-formatters) - A set of DGS Directives for common formatting use-cases [6 days ago]
+- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [1 day ago]
+- [graphql-java-kickstart/documentation](https://github.com/graphql-java-kickstart/documentation) -  [1 day ago]
+- [graphql-java-kickstart/graphql-java-kickstart.github.io](https://github.com/graphql-java-kickstart/graphql-java-kickstart.github.io) - GraphQL Kickstart Documentation [1 day ago]
+- [setchy/dgs-extended-formatters](https://github.com/setchy/dgs-extended-formatters) - A set of DGS Directives for common formatting use-cases [1 week ago]
 - [setchy/atlassify](https://github.com/setchy/atlassify) - Atlassian notifications on your menu bar. Available on macOS, Windows &amp; Linux.  [1 week ago]
 - [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) - Global GuideAlong Tours Explorer [1 week ago]
 - [setchy/homebrew-brews](https://github.com/setchy/homebrew-brews) - 🍻 My brews [1 week ago]
@@ -61,8 +61,8 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🔀 My recent pull requests</summary>
 
 
-- OPEN - [ci: harden PR triage for forks](https://github.com/gitify-app/gitify/pull/3859) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [3 days ago]
-- MERGED - [chore(deps): update GitHub Actions workflows](https://github.com/chentsulin/awesome-graphql/pull/895) to [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) [6 days ago]
+- OPEN - [ci: harden PR triage for forks](https://github.com/gitify-app/gitify/pull/3859) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [4 days ago]
+- MERGED - [chore(deps): update GitHub Actions workflows](https://github.com/chentsulin/awesome-graphql/pull/895) to [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) [1 week ago]
 - MERGED - [fix(deps): repair stale i18next lockfile references](https://github.com/gitify-app/gitify/pull/3826) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 week ago]
 - MERGED - [Revert &#34;chore(deps): lock file maintenance&#34;](https://github.com/gitify-app/gitify/pull/3825) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 week ago]
 - OPEN - [fix: preserve native author mentions in changelogs](https://github.com/googleapis/release-please/pull/2989) to [googleapis/release-please](https://github.com/googleapis/release-please) [2 weeks ago]
@@ -72,10 +72,10 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 - MERGED - [ci: use native Release Please commit author credits](https://github.com/setchy/atlassify/pull/4211) to [setchy/atlassify](https://github.com/setchy/atlassify) [2 weeks ago]
 - MERGED - [fix(sonar): explicitly discard unused promise results](https://github.com/setchy/atlassify/pull/4210) to [setchy/atlassify](https://github.com/setchy/atlassify) [2 weeks ago]
 - OPEN - [Support direct and indirect dependency grouping](https://github.com/dependabot/dependabot-core/pull/17101) to [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) [3 weeks ago]
-- MERGED - [fix(visual): install libjson-glib for Cinnamon](https://github.com/gitify-app/electron-menubar/pull/361) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [3 weeks ago]
-- CLOSED - [ci: use actionlint fork with self-repository syntax support](https://github.com/setchy/atlassify/pull/4171) to [setchy/atlassify](https://github.com/setchy/atlassify) [3 weeks ago]
-- MERGED - [chore(deps): hold cache-apt-pkgs-action at v1.6.3](https://github.com/gitify-app/electron-menubar/pull/360) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [3 weeks ago]
-- MERGED - [fix(security): resolve code scanning alerts](https://github.com/setchy/atlassify/pull/4170) to [setchy/atlassify](https://github.com/setchy/atlassify) [3 weeks ago]
+- MERGED - [fix(visual): install libjson-glib for Cinnamon](https://github.com/gitify-app/electron-menubar/pull/361) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [4 weeks ago]
+- CLOSED - [ci: use actionlint fork with self-repository syntax support](https://github.com/setchy/atlassify/pull/4171) to [setchy/atlassify](https://github.com/setchy/atlassify) [4 weeks ago]
+- MERGED - [chore(deps): hold cache-apt-pkgs-action at v1.6.3](https://github.com/gitify-app/electron-menubar/pull/360) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [4 weeks ago]
+- MERGED - [fix(security): resolve code scanning alerts](https://github.com/setchy/atlassify/pull/4170) to [setchy/atlassify](https://github.com/setchy/atlassify) [4 weeks ago]
 - MERGED - [fix(security): validate external links in the main process](https://github.com/gitify-app/gitify/pull/3755) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [4 weeks ago]
 - MERGED - [feat(issues): surface GitHub issue statuses](https://github.com/gitify-app/gitify/pull/3737) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 month ago]
 - CLOSED - [feat(connection): recover sooner after a failed wake fetch](https://github.com/gitify-app/gitify/pull/3736) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 month ago]
@@ -88,16 +88,16 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>⭐ Latest projects I've starred</summary>
 
 
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot): ⭐ 4753
-- [cyriltovena/leech](https://github.com/cyriltovena/leech): ⭐ 428
-- [anomalyco/rune](https://github.com/anomalyco/rune): ⭐ 15107
-- [Blueforcer/awtrix-ng](https://github.com/Blueforcer/awtrix-ng): ⭐ 633
-- [Blueforcer/awtrix3](https://github.com/Blueforcer/awtrix3): ⭐ 2335
-- [cloudflare/cf](https://github.com/cloudflare/cf): ⭐ 1315
-- [githubnext/projections](https://github.com/githubnext/projections): ⭐ 1434
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot): ⭐ 6110
+- [cyriltovena/leech](https://github.com/cyriltovena/leech): ⭐ 440
+- [anomalyco/rune](https://github.com/anomalyco/rune): ⭐ 15247
+- [Blueforcer/awtrix-ng](https://github.com/Blueforcer/awtrix-ng): ⭐ 634
+- [Blueforcer/awtrix3](https://github.com/Blueforcer/awtrix3): ⭐ 2336
+- [cloudflare/cf](https://github.com/cloudflare/cf): ⭐ 1319
+- [githubnext/projections](https://github.com/githubnext/projections): ⭐ 1443
 - [l3montree-dev/devguard-web](https://github.com/l3montree-dev/devguard-web): ⭐ 28
 - [canonical/reposcan](https://github.com/canonical/reposcan): ⭐ 7
-- [microsoft/FreeHand](https://github.com/microsoft/FreeHand): ⭐ 14907
+- [microsoft/FreeHand](https://github.com/microsoft/FreeHand): ⭐ 15016
 
 </details>
 
