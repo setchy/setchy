@@ -44,10 +44,10 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🚀 My recent contributions</summary>
 
 
-- [setchy/meme-driven.dev](https://github.com/setchy/meme-driven.dev) - Meme Driven Development (MDD) - A novel (and fun) approach to modern software development [2 days ago]
-- [graphql-java-kickstart/graphql-java-kickstart.github.io](https://github.com/graphql-java-kickstart/graphql-java-kickstart.github.io) - GraphQL Kickstart Documentation [3 days ago]
-- [graphql-java-kickstart/documentation](https://github.com/graphql-java-kickstart/documentation) -  [3 days ago]
-- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [3 days ago]
+- [setchy/meme-driven.dev](https://github.com/setchy/meme-driven.dev) - Meme Driven Development (MDD) - A novel (and fun) approach to modern software development [3 days ago]
+- [graphql-java-kickstart/graphql-java-kickstart.github.io](https://github.com/graphql-java-kickstart/graphql-java-kickstart.github.io) - GraphQL Kickstart Documentation [4 days ago]
+- [graphql-java-kickstart/documentation](https://github.com/graphql-java-kickstart/documentation) -  [4 days ago]
+- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [4 days ago]
 - [setchy/dgs-extended-formatters](https://github.com/setchy/dgs-extended-formatters) - A set of DGS Directives for common formatting use-cases [1 week ago]
 - [setchy/atlassify](https://github.com/setchy/atlassify) - Atlassian notifications on your menu bar. Available on macOS, Windows &amp; Linux.  [1 week ago]
 - [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) - Global GuideAlong Tours Explorer [1 week ago]
@@ -61,7 +61,7 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🔀 My recent pull requests</summary>
 
 
-- OPEN - [ci: harden PR triage for forks](https://github.com/gitify-app/gitify/pull/3859) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [6 days ago]
+- OPEN - [ci: harden PR triage for forks](https://github.com/gitify-app/gitify/pull/3859) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 week ago]
 - MERGED - [chore(deps): update GitHub Actions workflows](https://github.com/chentsulin/awesome-graphql/pull/895) to [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) [1 week ago]
 - MERGED - [fix(deps): repair stale i18next lockfile references](https://github.com/gitify-app/gitify/pull/3826) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [2 weeks ago]
 - MERGED - [Revert &#34;chore(deps): lock file maintenance&#34;](https://github.com/gitify-app/gitify/pull/3825) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [2 weeks ago]
@@ -69,9 +69,9 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 - MERGED - [fix(auth): bound and cancel device authorization attempts](https://github.com/gitify-app/gitify/pull/3804) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [2 weeks ago]
 - MERGED - [fix(auth): stop indefinite progress animations and clarify login states](https://github.com/gitify-app/gitify/pull/3803) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [2 weeks ago]
 - OPEN - [feat(github): add pull request and issue work-item views](https://github.com/gitify-app/gitify/pull/3800) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [2 weeks ago]
-- MERGED - [ci: use native Release Please commit author credits](https://github.com/setchy/atlassify/pull/4211) to [setchy/atlassify](https://github.com/setchy/atlassify) [2 weeks ago]
+- MERGED - [ci: use native Release Please commit author credits](https://github.com/setchy/atlassify/pull/4211) to [setchy/atlassify](https://github.com/setchy/atlassify) [3 weeks ago]
 - MERGED - [fix(sonar): explicitly discard unused promise results](https://github.com/setchy/atlassify/pull/4210) to [setchy/atlassify](https://github.com/setchy/atlassify) [3 weeks ago]
-- OPEN - [Support direct and indirect dependency grouping](https://github.com/dependabot/dependabot-core/pull/17101) to [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) [4 weeks ago]
+- OPEN - [Support direct and indirect dependency grouping](https://github.com/dependabot/dependabot-core/pull/17101) to [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) [1 month ago]
 - MERGED - [fix(visual): install libjson-glib for Cinnamon](https://github.com/gitify-app/electron-menubar/pull/361) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [1 month ago]
 - CLOSED - [ci: use actionlint fork with self-repository syntax support](https://github.com/setchy/atlassify/pull/4171) to [setchy/atlassify](https://github.com/setchy/atlassify) [1 month ago]
 - MERGED - [chore(deps): hold cache-apt-pkgs-action at v1.6.3](https://github.com/gitify-app/electron-menubar/pull/360) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [1 month ago]
@@ -88,16 +88,16 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>⭐ Latest projects I've starred</summary>
 
 
+- [ashtom/react-split-flap-display](https://github.com/ashtom/react-split-flap-display): ⭐ 7
 - [ToruAI/openspec-ui](https://github.com/ToruAI/openspec-ui): ⭐ 69
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot): ⭐ 7840
-- [cyriltovena/leech](https://github.com/cyriltovena/leech): ⭐ 467
-- [anomalyco/rune](https://github.com/anomalyco/rune): ⭐ 15512
-- [Blueforcer/awtrix-ng](https://github.com/Blueforcer/awtrix-ng): ⭐ 638
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot): ⭐ 8548
+- [cyriltovena/leech](https://github.com/cyriltovena/leech): ⭐ 540
+- [anomalyco/rune](https://github.com/anomalyco/rune): ⭐ 15638
+- [Blueforcer/awtrix-ng](https://github.com/Blueforcer/awtrix-ng): ⭐ 641
 - [Blueforcer/awtrix3](https://github.com/Blueforcer/awtrix3): ⭐ 2335
-- [cloudflare/cf](https://github.com/cloudflare/cf): ⭐ 1330
-- [githubnext/projections](https://github.com/githubnext/projections): ⭐ 1450
+- [cloudflare/cf](https://github.com/cloudflare/cf): ⭐ 1333
+- [githubnext/projections](https://github.com/githubnext/projections): ⭐ 1453
 - [l3montree-dev/devguard-web](https://github.com/l3montree-dev/devguard-web): ⭐ 28
-- [canonical/reposcan](https://github.com/canonical/reposcan): ⭐ 7
 
 </details>
 
