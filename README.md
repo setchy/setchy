@@ -44,15 +44,15 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🚀 My recent contributions</summary>
 
 
-- [setchy/meme-driven.dev](https://github.com/setchy/meme-driven.dev) - Meme Driven Development (MDD) - A novel (and fun) approach to modern software development [3 days ago]
-- [graphql-java-kickstart/graphql-java-kickstart.github.io](https://github.com/graphql-java-kickstart/graphql-java-kickstart.github.io) - GraphQL Kickstart Documentation [4 days ago]
-- [graphql-java-kickstart/documentation](https://github.com/graphql-java-kickstart/documentation) -  [4 days ago]
-- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [4 days ago]
+- [graphql-java-kickstart/graphql-java-kickstart.github.io](https://github.com/graphql-java-kickstart/graphql-java-kickstart.github.io) - GraphQL Kickstart Documentation [1 day ago]
+- [setchy/atlassify](https://github.com/setchy/atlassify) - Atlassian notifications on your menu bar. Available on macOS, Windows &amp; Linux.  [1 day ago]
+- [graphql-java-kickstart/documentation](https://github.com/graphql-java-kickstart/documentation) -  [1 day ago]
+- [gitify-app/gitify](https://github.com/gitify-app/gitify) - Git notifications on your menu bar. Available on macOS, Windows &amp; Linux. [1 day ago]
+- [setchy/meme-driven.dev](https://github.com/setchy/meme-driven.dev) - Meme Driven Development (MDD) - A novel (and fun) approach to modern software development [4 days ago]
+- [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) - Awesome list of GraphQL [5 days ago]
 - [setchy/dgs-extended-formatters](https://github.com/setchy/dgs-extended-formatters) - A set of DGS Directives for common formatting use-cases [1 week ago]
-- [setchy/atlassify](https://github.com/setchy/atlassify) - Atlassian notifications on your menu bar. Available on macOS, Windows &amp; Linux.  [1 week ago]
 - [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) - Global GuideAlong Tours Explorer [1 week ago]
 - [setchy/homebrew-brews](https://github.com/setchy/homebrew-brews) - 🍻 My brews [2 weeks ago]
-- [gitify-app/gitify](https://github.com/gitify-app/gitify) - Git notifications on your menu bar. Available on macOS, Windows &amp; Linux. [2 weeks ago]
 - [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) - ➖ High level way to create menubar desktop applications with Electron [3 weeks ago]
 
 </details>
@@ -61,7 +61,17 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>🔀 My recent pull requests</summary>
 
 
-- OPEN - [ci: harden PR triage for forks](https://github.com/gitify-app/gitify/pull/3859) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 week ago]
+- OPEN - [docs: update default keyboard shortcut in FAQ](https://github.com/setchy/atlassify/pull/4299) to [setchy/atlassify](https://github.com/setchy/atlassify) [1 day ago]
+- OPEN - [fix(shortcuts): change default keyboard shortcut to CommandOrControl&#43;Shift&#43;Alt&#43;A](https://github.com/setchy/atlassify/pull/4298) to [setchy/atlassify](https://github.com/setchy/atlassify) [1 day ago]
+- OPEN - [fix(shortcuts): change default global shortcut to avoid macOS conflicts](https://github.com/gitify-app/gitify/pull/3890) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 day ago]
+- OPEN - [chore(ci): explore arbitre for workflow linting and security](https://github.com/gitify-app/gitify/pull/3889) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 day ago]
+- OPEN - [fix(ci): consolidate release milestone assignment](https://github.com/gitify-app/gitify/pull/3887) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 day ago]
+- CLOSED - [fix(ci): add milestone for merged fork PRs](https://github.com/gitify-app/gitify/pull/3886) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 day ago]
+- MERGED - [fix(ci): skip SonarCloud analysis on fork PRs](https://github.com/gitify-app/gitify/pull/3885) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 day ago]
+- CLOSED - [fix(ci): allow fork checkout for SonarCloud analysis](https://github.com/gitify-app/gitify/pull/3884) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 day ago]
+- MERGED - [fix(ci): unblock required checks on fork PRs](https://github.com/gitify-app/gitify/pull/3883) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 day ago]
+- OPEN - [feat: add Windows Arm64 download option](https://github.com/gitify-app/website/pull/853) to [gitify-app/website](https://github.com/gitify-app/website) [1 day ago]
+- MERGED - [ci: harden PR triage for forks](https://github.com/gitify-app/gitify/pull/3859) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 week ago]
 - MERGED - [chore(deps): update GitHub Actions workflows](https://github.com/chentsulin/awesome-graphql/pull/895) to [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) [1 week ago]
 - MERGED - [fix(deps): repair stale i18next lockfile references](https://github.com/gitify-app/gitify/pull/3826) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [2 weeks ago]
 - MERGED - [Revert &#34;chore(deps): lock file maintenance&#34;](https://github.com/gitify-app/gitify/pull/3825) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [2 weeks ago]
@@ -71,16 +81,6 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 - OPEN - [feat(github): add pull request and issue work-item views](https://github.com/gitify-app/gitify/pull/3800) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [2 weeks ago]
 - MERGED - [ci: use native Release Please commit author credits](https://github.com/setchy/atlassify/pull/4211) to [setchy/atlassify](https://github.com/setchy/atlassify) [3 weeks ago]
 - MERGED - [fix(sonar): explicitly discard unused promise results](https://github.com/setchy/atlassify/pull/4210) to [setchy/atlassify](https://github.com/setchy/atlassify) [3 weeks ago]
-- OPEN - [Support direct and indirect dependency grouping](https://github.com/dependabot/dependabot-core/pull/17101) to [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) [1 month ago]
-- MERGED - [fix(visual): install libjson-glib for Cinnamon](https://github.com/gitify-app/electron-menubar/pull/361) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [1 month ago]
-- CLOSED - [ci: use actionlint fork with self-repository syntax support](https://github.com/setchy/atlassify/pull/4171) to [setchy/atlassify](https://github.com/setchy/atlassify) [1 month ago]
-- MERGED - [chore(deps): hold cache-apt-pkgs-action at v1.6.3](https://github.com/gitify-app/electron-menubar/pull/360) to [gitify-app/electron-menubar](https://github.com/gitify-app/electron-menubar) [1 month ago]
-- MERGED - [fix(security): resolve code scanning alerts](https://github.com/setchy/atlassify/pull/4170) to [setchy/atlassify](https://github.com/setchy/atlassify) [1 month ago]
-- MERGED - [fix(security): validate external links in the main process](https://github.com/gitify-app/gitify/pull/3755) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 month ago]
-- MERGED - [feat(issues): surface GitHub issue statuses](https://github.com/gitify-app/gitify/pull/3737) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 month ago]
-- CLOSED - [feat(connection): recover sooner after a failed wake fetch](https://github.com/gitify-app/gitify/pull/3736) to [gitify-app/gitify](https://github.com/gitify-app/gitify) [1 month ago]
-- MERGED - [chore(data): backfill completed tour dates](https://github.com/setchy/guidealong-maps/pull/171) to [setchy/guidealong-maps](https://github.com/setchy/guidealong-maps) [1 month ago]
-- MERGED - [fix: show update download status in tray menu](https://github.com/setchy/atlassify/pull/4129) to [setchy/atlassify](https://github.com/setchy/atlassify) [1 month ago]
 
 </details>
 
@@ -88,16 +88,16 @@ Distinguished Engineer // Chief Architect // Senior Executive (VP)
 <summary>⭐ Latest projects I've starred</summary>
 
 
-- [ashtom/react-split-flap-display](https://github.com/ashtom/react-split-flap-display): ⭐ 7
+- [stryker-mutator/stryker-js](https://github.com/stryker-mutator/stryker-js): ⭐ 3586
+- [ashtom/react-split-flap-display](https://github.com/ashtom/react-split-flap-display): ⭐ 9
 - [ToruAI/openspec-ui](https://github.com/ToruAI/openspec-ui): ⭐ 69
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot): ⭐ 8548
-- [cyriltovena/leech](https://github.com/cyriltovena/leech): ⭐ 540
-- [anomalyco/rune](https://github.com/anomalyco/rune): ⭐ 15638
-- [Blueforcer/awtrix-ng](https://github.com/Blueforcer/awtrix-ng): ⭐ 641
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot): ⭐ 9216
+- [cyriltovena/leech](https://github.com/cyriltovena/leech): ⭐ 572
+- [anomalyco/rune](https://github.com/anomalyco/rune): ⭐ 15738
+- [Blueforcer/awtrix-ng](https://github.com/Blueforcer/awtrix-ng): ⭐ 642
 - [Blueforcer/awtrix3](https://github.com/Blueforcer/awtrix3): ⭐ 2335
-- [cloudflare/cf](https://github.com/cloudflare/cf): ⭐ 1333
-- [githubnext/projections](https://github.com/githubnext/projections): ⭐ 1453
-- [l3montree-dev/devguard-web](https://github.com/l3montree-dev/devguard-web): ⭐ 28
+- [cloudflare/cf](https://github.com/cloudflare/cf): ⭐ 1336
+- [githubnext/projections](https://github.com/githubnext/projections): ⭐ 1465
 
 </details>
 
